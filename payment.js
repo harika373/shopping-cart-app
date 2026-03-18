@@ -1,4 +1,6 @@
-function validatePayment(paymentMethod) {
+function validatePayment(paymentMethod, amount) {
+    console.log(`Total amount to pay: ₹${amount}`);
+
     if (paymentMethod === 'Credit Card') {
         console.log('Payment validated successfully with Credit Card.');
     } else if (paymentMethod === 'PayPal') {
